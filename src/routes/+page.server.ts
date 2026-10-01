@@ -43,6 +43,12 @@ export const load: PageServerLoad = async ({ locals }) => {
 
 export const actions = {
 	createPR: async ({ request, locals }) => {
+		return fail(410, {
+			success: false,
+			for: 'create',
+			message: 'Uploading badges is no longer possible.'
+		});
+
 		try {
 			const result = await validateCreateRequest(request);
 			if (!result.success) return result.error;
@@ -129,6 +135,12 @@ export const actions = {
 	},
 
 	updatePR: async ({ request, locals }) => {
+		return fail(410, {
+			success: false,
+			for: 'update',
+			message: 'Uploading badges is no longer possible.'
+		});
+
 		try {
 			const result = await validateUpdateRequest(request);
 			if (!result.success) return result.error;
