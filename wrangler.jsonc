@@ -13,7 +13,7 @@
 		"directory": ".svelte-kit/cloudflare"
 	},
 	"observability": {
-		"enabled": true
+		"enabled": false
 	}
 	/**
 	 * Smart Placement
